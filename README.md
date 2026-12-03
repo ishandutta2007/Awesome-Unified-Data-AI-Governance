@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./asset/banner.svg" alt="Awesome Unified Data & AI Governance Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Awesome Unified Data & AI Governance Banner" width="100%" />
 </p>
 
 <p align="center">
